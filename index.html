@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blaize Pangan — Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- CERT MODAL -->
+  <div id="certModal" class="cert-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+    <div class="cert-modal-box">
+      <button class="cert-modal-close" id="certModalClose" aria-label="Close certificate">&times;</button>
+      <div class="cert-modal-img-wrap">
+        <img id="certModalImg" src="" alt="" class="cert-modal-img"/>
+        <div class="cert-modal-img-placeholder" id="certModalPlaceholder">
+          <span class="cert-modal-placeholder-icon" id="certModalIcon"></span>
+          <span class="cert-modal-placeholder-text">Certificate Image</span>
+        </div>
+      </div>
+      <div class="cert-modal-body">
+        <p class="cert-modal-issuer" id="certModalIssuer"></p>
+        <h2 class="cert-modal-title" id="certModalTitle"></h2>
+        <p class="cert-modal-date" id="certModalDate"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>BLAIZE<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero"           class="nav-link">Home</a></li>
+      <li><a href="#about"          class="nav-link">About</a></li>
+      <li><a href="#skills"         class="nav-link">Skills</a></li>
+      <li><a href="#projects"       class="nav-link">Projects</a></li>
+      <li><a href="#certifications" class="nav-link">Certs</a></li>
+      <li><a href="#contact"        class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-glow glow-cyan"></div>
+    <div class="hero-bg-glow glow-purple"></div>
+    <div class="scanlines"></div>
+    <div class="hero-content">
+      <div class="hero-photo-wrap">
+        <div class="photo-halo"></div>
+        <img src="my photo.png" alt="Photo of Blaize Pangan" class="hero-photo" id="heroPhoto"/>
+        <div class="photo-corner tl"></div>
+        <div class="photo-corner tr"></div>
+        <div class="photo-corner bl"></div>
+        <div class="photo-corner br"></div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-eyebrow"><span class="eyebrow-line"></span> Hello, I am</p>
+        <h1 class="hero-name glitch" data-text="Blaize Pangan">Blaize Pangan</h1>
+        <div class="hero-title-wrap">
+          <p class="hero-title" id="typedTitle"></p><span class="title-cursor">_</span>
+        </div>
+        <p class="hero-desc">BSIT STUDENT OF GUAGUA NATIONAL COLLEGES, INC.</p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn-led btn-cyan led-btn">
+            <span class="led-ring"></span><span class="btn-label">View My Work</span><span class="btn-shine"></span>
+          </a>
+          <a href="#contact" class="btn-led btn-ghost led-btn">
+            <span class="led-ring"></span><span class="btn-label">Get In Touch</span><span class="btn-shine"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label"><span class="label-num">01</span> About Me</div>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I am 21 years of age, I'm from San Miguel Lubao Pampanga. Currently taking BSIT at Guagua National Colleges, Inc.
+          I am very interested at video and photo editing and I am also interested at programming. When I'm not studying my hobbies are 
+          playing online game, singing, playing instruments.</p>
+          <a href="#contact" class="btn-led btn-purple led-btn" style="margin-top:32px">
+            <span class="led-ring"></span><span class="btn-label">Hire Me</span><span class="btn-shine"></span>
+          </a>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card reveal"><div class="stat-glow"></div>
+            <span class="stat-num" data-count="3">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Projects Done</span></div>
+          <div class="stat-card reveal"><div class="stat-glow"></div>
+            <span class="stat-num" data-count="5">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Certifications</span></div>
+          <div class="stat-card reveal"><div class="stat-glow"></div>
+            <span class="stat-num" data-count="2">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Years Coding</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label"><span class="label-num">02</span> Skills</div>
+      <h2 class="section-title">What I Work With</h2>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <div class="skill-group-header">
+            <span class="skill-dot"></span>
+            <h3 class="skill-category">Frontend</h3>
+          </div>
+          <ul class="skill-list">
+            <li class="skill-tag">HTML</li>
+            <li class="skill-tag">CSS</li>
+            <li class="skill-tag">JavaScript</li>
+            <li class="skill-tag">PHP</li>
+            <li class="skill-tag">PHYTON</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <div class="skill-group-header">
+            <span class="skill-dot"></span>
+            <h3 class="skill-category">Backend</h3>
+          </div>
+          <ul class="skill-list">
+            <li class="skill-tag">PHP</li>
+            <li class="skill-tag">MySQL</li>
+            <li class="skill-tag">XAMPP</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <div class="skill-group-header">
+            <span class="skill-dot"></span>
+            <h3 class="skill-category">Tools</h3>
+          </div>
+          <ul class="skill-list">
+            <li class="skill-tag">Git</li>
+            <li class="skill-tag">GitHub</li>
+            <li class="skill-tag">VS Code</li>
+            <li class="skill-tag">Figma</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label"><span class="label-num">03</span> Projects</div>
+      <h2 class="section-title">Things I've Built</h2>
+      <div class="projects-grid">
+        <div class="project-card reveal" style="--card-color:#00f5ff">
+          <div class="card-glow"></div>
+          <div class="card-top-bar"></div>
+          <div class="project-number">01</div>
+          <h3 class="project-title">Braft's Food House</h3>
+          <p class="project-desc">An online ordering food system.</p>
+          <div class="project-tags">
+            <span class="tag">FIGMA</span>
+          </div>
+          <a href="https://www.figma.com/design/yrT1R31EloEVMZgVko5uDB/capstone?node-id=570-12128&t=twQXGORkljCaVVMp-1" class="btn-led btn-project led-btn" target="_blank">
+            <span class="led-ring"></span><span class="btn-label">View Project →</span><span class="btn-shine"></span>
+          </a>
+        </div>
+        <div class="project-card reveal" style="--card-color:#bf5fff">
+          <div class="card-glow"></div>
+          <div class="card-top-bar"></div>
+          <div class="project-number">02</div>
+          <h3 class="project-title">The Lion King</h3>
+          <p class="project-desc">My own design of the lion king.</p>
+          <div class="project-tags">
+            <span class="tag">FIGMA</span>
+          </div>
+          <a href="https://www.figma.com/design/twsseFP2i7bt6MWIMNP1ci/Untitled?node-id=0-1&t=n7N7E4HoUVOsulsT-1" class="btn-led btn-project led-btn" target="_blank">
+            <span class="led-ring"></span><span class="btn-label">View Project →</span><span class="btn-shine"></span>
+          </a>
+        </div>
+        <div class="project-card reveal" style="--card-color:#00ff9f">
+          <div class="card-glow"></div>
+          <div class="card-top-bar"></div>
+          <div class="project-number">03</div>
+          <h3 class="project-title">Activity Web Design</h3>
+          <p class="project-desc">An own design of our school.</p>
+          <div class="project-tags">
+            <span class="tag">FIGMA</span>
+          </div>
+          <a href="https://www.figma.com/design/ZfjBBzoK1JVHeVSFeNpZLn/ACTIVITY-WEB-DESIGN?node-id=0-1&t=n7N7E4HoUVOsulsT-1" class="btn-led btn-project led-btn" target="_blank">
+            <span class="led-ring"></span><span class="btn-label">View Project →</span><span class="btn-shine"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-label"><span class="label-num">04</span> Certifications</div>
+      <h2 class="section-title">Credentials</h2>
+      <p class="certs-hint">Click to view photo</p>
+      <div class="certs-grid">
+
+        <div class="cert-card reveal cert-clickable" style="--cert-color:#00f5ff"
+          data-title="IT Essentials: PC Hardware and Software"
+          data-issuer="Networking Academy"
+          data-date="Feb 2024"
+          data-icon="ITE"
+          data-img="PC HARDWARE AND SOFTWARE.png">
+          <div class="cert-glow"></div>
+          <div class="cert-icon-wrap"><span class="cert-icon">ITE</span></div>
+          <div class="cert-info">
+            <h3 class="cert-title">IT Essentials: PC Hardware and Software</h3>
+            <p class="cert-issuer">Networking Academy</p>
+          </div>
+          <div class="cert-badge">2024</div>
+          <div class="cert-view-hint">View ↗</div>
+        </div>
+
+        <div class="cert-card reveal cert-clickable" style="--cert-color:#ffdd00"
+          data-title="IT SPECIALIST - Networking"
+          data-issuer="Certiport"
+          data-date="Jan 2024"
+          data-icon="ITS"
+          data-img="ITS.png">
+          <div class="cert-glow"></div>
+          <div class="cert-icon-wrap"><span class="cert-icon">ITS</span></div>
+          <div class="cert-info">
+            <h3 class="cert-title">IT SPECIALIST - Networking</h3>
+            <p class="cert-issuer">Certiport</p>
+          </div>
+          <div class="cert-badge">2026</div>
+          <div class="cert-view-hint">View ↗</div>
+        </div>
+
+        <div class="cert-card reveal cert-clickable" style="--cert-color:#00f5ff"
+          data-title="Partner: PCAP - Programming Essentials in Python"
+          data-issuer="Networking Academy"
+          data-date="August 2025"
+          data-icon="P"
+          data-img="PHYTON.png">
+          <div class="cert-glow"></div>
+          <div class="cert-icon-wrap"><span class="cert-icon">P</span></div>
+          <div class="cert-info">
+            <h3 class="cert-title">Partner: PCAP - Programming Essentials in Python</h3>
+            <p class="cert-issuer">Networking Academy</p>
+          </div>
+          <div class="cert-badge">2025</div>
+          <div class="cert-view-hint">View ↗</div>
+        </div>
+
+        <div class="cert-card reveal cert-clickable" style="--cert-color:#bf5fff"
+          data-title="Getting Started with Cisco Packet Tracer"
+          data-issuer="Networking Academy"
+          data-date="Feb 2025"
+          data-icon="G"
+          data-img="CISCO.png">
+          <div class="cert-glow"></div>
+          <div class="cert-icon-wrap"><span class="cert-icon">G</span></div>
+          <div class="cert-info">
+            <h3 class="cert-title">Getting Started with Cisco Packet Tracer</h3>
+            <p class="cert-issuer">Networking Academy</p>
+          </div>
+          <div class="cert-badge">2025</div>
+          <div class="cert-view-hint">View ↗</div>
+        </div>
+
+        <div class="cert-card reveal cert-clickable" style="--cert-color:#00ff9f"
+          data-title="Python Essentials 2"
+          data-issuer="Networking Academy"
+          data-date="June 2025"
+          data-icon="PE2"
+          data-img="PHYTON 2.png">
+          <div class="cert-glow">PE2</div>
+          <div class="cert-icon-wrap"><span class="cert-icon">PE2</span></div>
+          <div class="cert-info">
+            <h3 class="cert-title">Python Essentials 2</h3>
+            <p class="cert-issuer">Networking Academy</p>
+          </div>
+          <div class="cert-badge">2025</div>
+          <div class="cert-view-hint">View ↗</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label"><span class="label-num">05</span> Contact</div>
+      <h2 class="section-title">Let's Talk</h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item"><span class="contact-icon-wrap">✉</span><a href="mailto:blaizepangan796@gmail.com">blaizepangan796@gmail.com</a></div>
+          <div class="contact-item"><span class="contact-icon-wrap">📞</span><span>+63 930 917 4003</span></div>
+          <div class="contact-item"><span class="contact-icon-wrap">📍</span><span>Lubao, Pampanga, Philippines</span></div>
+          <div class="contact-item"><span class="contact-icon-wrap">🐙</span><a href="https://github.com/yourusername" target="_blank">GitHub</a></div>
+          <div class="contact-item"><span class="contact-icon-wrap">FB</span><a href="https://www.facebook.com/share/18fnCPLSko/" target="_blank">Facebook</a></div>
+        </div>
+        <form id="contactForm" class="contact-form reveal">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Name</label>
+              <input type="text" id="fname" name="name" placeholder="" required/>
+            </div>
+            <div class="form-group">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" name="email" placeholder="" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-led btn-cyan led-btn" id="submitBtn">
+            <span class="led-ring"></span><span class="btn-label">Send Message ✈</span><span class="btn-shine"></span>
+          </button>
+          <div id="formMsg" class="form-feedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-line"></div>
+    <p>Crafted with <span class="footer-heart">♥</span> by <strong>Blaize Pangan</strong> &nbsp;·&nbsp; 2025</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
